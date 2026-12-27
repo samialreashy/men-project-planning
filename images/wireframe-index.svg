@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" font-family="Arial">
+<path fill="#fff" d="M0 0h980v680H0z"/>
+<path fill="none" stroke="#000" stroke-width="1.8" d="M22 43L960 41 958 664 21 662ZM20 110L960 110M44 128L937 131 935 259 43 262ZM785 279L933 282 936 324 784 322ZM46 345L324 343 327 636 45 634ZM67 503L305 501 303 518 66 516ZM156 502L156 516M64 573L307 576 305 618 63 621ZM350 344L628 347 631 635 349 633ZM371 502L609 500 612 517 370 515ZM514 502L514 516M368 577L611 575 609 617 372 620ZM654 343L937 346 935 634 653 637ZM675 501L913 504 916 516 674 514ZM867 502L867 516M677 576L915 574 913 621 676 619Z"/>
+<g font-size="18"><text x="65" y="415">Final - tomorrow</text><text x="65" y="447">2 of 4 topics done</text><text x="65" y="543">not enough time!</text><text x="370" y="415">Final - in 2 days</text><text x="370" y="447">3 of 5 topics done</text><text x="370" y="543">needs attention</text><text x="675" y="415">Final - in 4 days</text><text x="675" y="447">4 of 5 topics done</text><text x="675" y="543">on track</text></g>
+<g font-size="19"><text x="65" y="198">Smart contracts - Blockchain</text><text x="65" y="232">Consensus - Blockchain</text><text x="500" y="198">3 h</text><text x="500" y="232">1 h</text></g>
+<g font-size="19" text-anchor="middle"><text x="860" y="308">+ New exam</text><text x="185" y="603">View exam</text><text x="490" y="603">View exam</text><text x="795" y="603">View exam</text></g>
+<g font-size="19" text-anchor="end"><text x="935" y="84">Sign out</text><text x="830" y="84">New exam</text><text x="706" y="84">My exams</text></g>
+<g font-size="20"><text x="65" y="491">38% ready</text><text x="370" y="491">60% ready</text><text x="675" y="491">80% ready</text></g>
+<g font-size="22"><text x="20" y="25">Index page - My exams</text><text x="65" y="163">Study today (4 hours)</text></g>
+<g font-size="23"><text x="65" y="382">Blockchain</text><text x="370" y="382">IT Auditing</text><text x="675" y="382">Chinese</text></g>
+<g font-size="26"><text x="45" y="87">ExamReady</text><text x="45" y="310">My exams</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" font-family="Arial">
+<path fill="#fff" d="M0 0h980v680H0z"/>
+<path fill="none" stroke="#000" stroke-width="1.8" d="M22 43L960 41 958 664 21 662ZM20 110L960 110M44 207L472 210 470 252 43 255ZM510 208L933 211 936 253 509 251ZM46 299L469 297 472 344 45 342ZM512 300L935 298 933 345 511 343ZM43 391L936 389 934 431 47 434ZM44 477L937 480 935 548 43 551ZM45 584L213 587 216 629 44 627ZM236 585L354 583 357 630 235 628Z"/>
+<g font-size="18"><text x="45" y="199">Course code</text><text x="510" y="199">Course name</text><text x="45" y="289">Exam type</text><text x="59" y="327">Quiz / Midterm / Final</text><text x="510" y="289">Date and time</text><text x="45" y="379">Location</text><text x="45" y="469">Notes</text></g>
+<g font-size="19" text-anchor="middle"><text x="130" y="613">Add exam</text><text x="295" y="613">Cancel</text></g>
+<g font-size="19" text-anchor="end"><text x="935" y="84">Sign out</text><text x="830" y="84">New exam</text><text x="706" y="84">My exams</text></g>
+<g font-size="22"><text x="20" y="25">New exam page</text></g>
+<g font-size="26"><text x="45" y="87">ExamReady</text></g>
+<g font-size="30"><text x="45" y="157">Add an exam</text></g>
+</svg>

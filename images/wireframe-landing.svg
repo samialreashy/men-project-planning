@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" font-family="Arial">
+<path fill="#fff" d="M0 0h980v680H0z"/>
+<path fill="none" stroke="#000" stroke-width="1.8" d="M22 43L960 41 958 664 21 662ZM20 110L960 110M59 358L232 361 230 403 58 406ZM250 359L378 362 381 404 249 402ZM561 170L899 168 902 471 560 469ZM560 170L900 470M900 170L560 470"/>
+<g font-size="18" text-anchor="middle"><text x="730" y="502">picture</text></g>
+<g font-size="19" text-anchor="middle"><text x="145" y="388">Get started</text><text x="315" y="388">Sign in</text></g>
+<g font-size="19" text-anchor="end"><text x="935" y="84">Sign in</text><text x="842" y="84">Sign up</text></g>
+<g font-size="21"><text x="60" y="280">Add your exams and topics.</text><text x="60" y="312">The app tells you what to study first.</text></g>
+<g font-size="22"><text x="20" y="25">Landing page</text></g>
+<g font-size="26"><text x="45" y="87">ExamReady</text></g>
+<g font-size="36"><text x="60" y="224">Know what to study today</text></g>
+</svg>
